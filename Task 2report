@@ -1,0 +1,33 @@
+Cybersecurity Internship – Task 2
+
+Phishing Email Analysis Report
+
+Email Details:
+
+From: support@amaz0n-support.com
+
+Subject: Urgent – Your account will be locked
+
+°Phishing Indicators:
+•Spoofed sender email (fake domain: amaz0n)
+
+•Urgent message to scare the user
+
+•Fake link (redirects to phishing site)
+
+•Suspicious attachment: invoice.pdf
+
+•Grammar and spelling mistakes
+
+°Tools Used:
+https://phishing.org/phishing-examples
+
+https://mxtoolbox.com/EmailHeaders.aspx
+
+Conclusion:
+The email is a phishing attempt using a fake sender, urgent tone, and fake link to trick users and steal data.
+
+Submitted by:
+
+Anguru Srinivasarao
+
